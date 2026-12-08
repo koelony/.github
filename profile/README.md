@@ -36,7 +36,9 @@ Cantonese–English code-switching included.
 | **Qwen3-ASR 0.6B Cantonese HK**        | A third of the size, runs [in your browser](https://demo.koelony.com) on WebGPU               | [BF16](https://huggingface.co/koelony/Qwen3-ASR-0.6B-Cantonese-HK) · [GGUF](https://huggingface.co/koelony/Qwen3-ASR-0.6B-Cantonese-HK-GGUF)                                                                                                                                                                                                                   |
 
 Used by [Munia](https://koelony.com/munia/), a free, open-source dictation app for macOS and Windows with on-device transcription
-([source code](https://github.com/koelony/koeltype)). The GGUFs are also compatible with
+([source code](https://github.com/koelony/munia)), and by
+[Koel](https://koelony.com/koel/), a Chrome extension that turns Cantonese voice messages in WhatsApp Web into text
+([source code](https://github.com/koelony/koel)). The GGUFs are also compatible with
 [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) / [Hex](https://github.com/anomalyco/hex) (macOS) via
 single-file builds in `transcribe-cpp/`.
 
