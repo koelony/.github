@@ -14,6 +14,8 @@
 
 <p align="center">
   <a href="https://koelony.com">koelony.com</a> ·
+  <a href="https://koelony.com/munia/">Munia</a> ·
+  <a href="https://koelony.com/cloud/">Koelony Cloud</a> ·
   <a href="https://demo.koelony.com">Live demo</a> ·
   <a href="https://github.com/koelony/qwen3-asr-cantonese-hk">Qwen3-ASR Cantonese</a> ·
   <a href="https://huggingface.co/koelony">Hugging Face</a> ·
@@ -35,10 +37,8 @@ Cantonese–English code-switching included.
 | **Qwen3-ASR 1.7B Cantonese HK** (v2.1) | Most accurate. FLEURS CER 3.89% (Whisper large-v3: 20.97%), hotword biasing with 0% parroting | [GitHub](https://github.com/koelony/qwen3-asr-cantonese-hk) · [BF16](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK) · [GGUF](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK-GGUF) · [FP8](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK-FP8) · [NVFP4](https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK-NVFP4) |
 | **Qwen3-ASR 0.6B Cantonese HK**        | A third of the size, runs [in your browser](https://demo.koelony.com) on WebGPU               | [BF16](https://huggingface.co/koelony/Qwen3-ASR-0.6B-Cantonese-HK) · [GGUF](https://huggingface.co/koelony/Qwen3-ASR-0.6B-Cantonese-HK-GGUF)                                                                                                                                                                                                                   |
 
-Used by [Munia](https://koelony.com/munia/), a free, open-source dictation app for macOS and Windows with on-device transcription
-([source code](https://github.com/koelony/munia)), and by
-[Koel](https://koelony.com/koel/), a Chrome extension that turns Cantonese voice messages in WhatsApp Web into text
-([source code](https://github.com/koelony/koel)). The GGUFs are also compatible with
+Used by **[Munia](https://koelony.com/munia/)** ([GitHub](https://github.com/koelony/munia)) — free, open-source voice typing for **macOS, Windows, and Android** (run models on-device, connect your devices via **[KoelRelay](https://koelony.com/relay/)** ([GitHub](https://github.com/koelony/koel-relay)), or use hosted **[Koelony Cloud](https://koelony.com/cloud/)** with no model setup) — and by
+**[Koel](https://koelony.com/koel/)** ([GitHub](https://github.com/koelony/koel)), a Chrome extension that turns Cantonese voice messages in WhatsApp Web into text. The GGUFs are also compatible with
 [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) / [Hex](https://github.com/anomalyco/hex) (macOS) via
 single-file builds in `transcribe-cpp/`.
 
