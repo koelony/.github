@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <b>Speech and language models for Hong Kong Cantonese.</b><br />
-  香港廣東話語音同語言模型，有開源發佈，亦有用喺我哋產品嘅模型。
+  <b>Cantonese ASR (speech-to-text) and language models for Hong Kong.</b><br />
+  香港廣東話語音識別同語言模型，有開源發佈，亦有用喺我哋產品嘅模型。
 </p>
 
 <p align="center">
